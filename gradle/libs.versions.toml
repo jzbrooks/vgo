@@ -7,7 +7,7 @@ android-tools = "32.5.3"
 kotlinpoet = "2.4.0"
 r8 = "9.6.1"
 changelog = "2.5.0"
-ktlint-gradle = "14.2.0"
+ktlint-gradle = "15.0.1"
 maven-publish = "0.37.0"
 intellij-platform = "2.20.1"
 
